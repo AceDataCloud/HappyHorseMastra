@@ -18,7 +18,7 @@ npm install https://github.com/AceDataCloud/HappyHorseMastra/releases/download/v
 
 ## 2. 注册并获取应用密钥
 
-1. 登录 [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=happyhorsemastra_readme_api_key)。新账户没有 General application 时，先点 **Initialize General Application**。
+1. 登录 [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=happyhorsemastra_readme_api_key)。
 2. 打开 **General application**，复制应用 Key；也可进入 **Manage Keys → Create** 创建名为 `Mastra HappyHorse` 的专用 Key。
 3. 检查 HappyHorse 权限、余额、有效期和当前价格。若启用 **Allowed APIs**，本教程至少需要 `/happyhorse/videos` 与 `/happyhorse/tasks`；其他工具按需配置其对应 API。
 
