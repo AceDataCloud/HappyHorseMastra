@@ -1,6 +1,6 @@
 {
   "name": "@acedatacloud/mastra-happyhorse",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "HappyHorse video generation, image-to-video, reference-to-video, video editing ToolProvider for Mastra agents and Studio, by Ace Data Cloud.",
   "type": "module",
   "license": "MIT",
